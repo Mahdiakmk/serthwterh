@@ -1,13 +1,13 @@
 import { useCallback, useEffect, useState } from 'react'
 import Logo from '../components/Logo'
 import { apiGet, apiPost } from '../lib/api'
-import { Button, Empty, Label, Panel, StatusPill, TextInput } from './ui'
-import ContentEditor from './ContentEditor'
-import ServicesEditor from './ServicesEditor'
-import HighlightsEditor from './HighlightsEditor'
-import RequestsPanel from './RequestsPanel'
-import NavEditor from './NavEditor'
-import MediaPanel from './MediaPanel'
+import { Button, Empty, Label, Panel, StatusPill, TextInput } from '../admin/ui'
+import ContentEditor from '../admin/ContentEditor'
+import ServicesEditor from '../admin/ServicesEditor'
+import HighlightsEditor from '../admin/HighlightsEditor'
+import RequestsPanel from '../admin/RequestsPanel'
+import NavEditor from '../admin/NavEditor'
+import MediaPanel from '../admin/MediaPanel'
 
 const TABS = [
   { id: 'overview', label: 'Overview' },
@@ -45,7 +45,7 @@ function Login({ onSuccess }) {
       <div className="pointer-events-none absolute inset-0 bg-[linear-gradient(rgba(226,232,240,0.035)_1px,transparent_1px),linear-gradient(90deg,rgba(226,232,240,0.035)_1px,transparent_1px)] bg-[size:64px_64px]" />
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,rgba(0,240,255,0.08),transparent_55%)]" />
 
-      <form onSubmit={submit} className="relative w-full max-w-[420px] border border-white/12 bg-steel/50 p-8 backdrop-blur">
+      <form onSubmit={submit} className="relative w-full max-w-[420px] border border-white/10 bg-steel/50 p-8 backdrop-blur">
         <Logo />
         <h1 className="mt-8 font-display text-xl text-platinum">Control room</h1>
         <p className="mt-1.5 font-mono text-[9px] uppercase tracking-widest2 text-anodized">

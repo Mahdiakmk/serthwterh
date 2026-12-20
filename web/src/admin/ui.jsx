@@ -28,7 +28,7 @@ export function Label({ children }) {
 }
 
 const inputClass =
-  'min-h-[40px] w-full border border-white/12 bg-obsidian/60 px-3 py-2 text-[13.5px] text-platinum outline-none transition-colors focus:border-ion/60'
+  'min-h-[40px] w-full border border-white/10 bg-obsidian/60 px-3 py-2 text-[13.5px] text-platinum outline-none transition-colors focus:border-ion/60'
 
 export function TextInput({ className = '', ...props }) {
   return <input className={`${inputClass} ${className}`} {...props} />

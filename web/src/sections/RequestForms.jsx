@@ -436,7 +436,7 @@ function Panel({ code, label, kicker, title, intro, children, accent = false }) 
     <Reveal className="relative h-full">
       <div
         className={`relative flex h-full flex-col border p-6 md:p-9 ${
-          accent ? 'border-ion/25 bg-obsidian/60' : 'border-white/12 bg-obsidian/55'
+          accent ? 'border-ion/25 bg-obsidian/60' : 'border-white/10 bg-obsidian/55'
         }`}
       >
         <div className="flex items-center justify-between border-b border-white/10 pb-4">

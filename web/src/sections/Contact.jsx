@@ -20,7 +20,7 @@ function SupplyMap() {
   const reduced = useReducedMotion()
 
   return (
-    <div className="relative border border-white/12 bg-obsidian/50 p-4 md:p-6">
+    <div className="relative border border-white/10 bg-obsidian/50 p-4 md:p-6">
       <div className="flex items-center justify-between border-b border-white/10 pb-3">
         <span className="mono-label text-ion/80">LANE MATRIX</span>
         <span className="mono-label" data-i18n>

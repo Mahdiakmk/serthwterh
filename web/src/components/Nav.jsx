@@ -124,7 +124,7 @@ export default function Nav() {
       <AnimatePresence>
         {open && (
           <motion.div
-            className="fixed inset-0 z-40 flex flex-col justify-center bg-obsidian/97 px-6 pt-24 lg:hidden"
+            className="fixed inset-0 z-40 flex flex-col justify-center bg-obsidian/95 px-6 pt-24 backdrop-blur-xl lg:hidden"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
